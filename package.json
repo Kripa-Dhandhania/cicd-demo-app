@@ -1,0 +1,12 @@
+
+{
+  "name": "cicd-demo-app",
+  "version": "1.0.0",
+  "description": "A CI/CD demonstration using Jenkins and GitHub Actions",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node test.js",
+    "build": "node --check app.js"
+  }
+}
